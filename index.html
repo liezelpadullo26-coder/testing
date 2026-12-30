@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Queenie ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MUSIC BUTTON -->
+    <button id="music" aria-label="Toggle music">♫</button>
+
+    <audio id="song" loop src="the-archer.mp3"></audio>
+
+    <div id="notice" role="status"></div>
+
+    <main>
+
+        <!-- HOME PAGE -->
+        <section id="home" class="page active">
+
+            <h1>You've got mail!</h1>
+
+            <button class="envelope"
+                onclick="openMail()"
+                aria-label="Open envelope">
+
+                <span class="flap"></span>
+                <img src="boy.png" alt="Cute face sticker" class="seal-photo">
+                <span class="hint">Click the envelope to open</span>
+
+            </button>
+
+            <p>for my love, marky💗</p>
+
+        </section>
+
+
+        <!-- MENU PAGE -->
+        <section id="menu" class="page">
+
+            <h1>Pick a surprise...</h1>
+
+            <div class="choices">
+
+                <button onclick="show('letter')">
+                    <img src="message.png" alt="Message">
+                    a message for you
+                </button>
+
+                <button onclick="show('memories')">
+                    <img src="memories.png" alt="Memories">
+                    the memories
+                </button>
+
+                <button onclick="show('gift')">
+                    <img src="gift.png" alt="Gift">
+                    a gift
+                </button>
+
+            </div>
+
+            <button class="back" onclick="show('home')">
+                back
+            </button>
+
+        </section>
+
+
+        <!-- BIRTHDAY LETTER -->
+        <section id="letter" class="page">
+
+            <div class="message-pages">
+
+                <img src="message1.png" alt="Birthday message page 1">
+
+                <img src="message2.png" alt="Birthday message page 2">
+
+                <img src="message3.png" alt="Birthday message page 3">
+
+                <img src="message4.png" alt="Birthday message page 4">
+
+            </div>
+
+            <button class="back" onclick="show('menu')">
+                back
+            </button>
+
+        </section>
+
+
+        <!-- MEMORIES PAGE -->
+        <section id="memories" class="page">
+
+            <h1>Our little memories</h1>
+
+            <div class="scrap">
+
+                <figure>
+                    <img src="photo1.jpg" alt="Memory 1">
+                    <figcaption>Labuuuu all♡</figcaption>
+                </figure>
+
+                <p>
+                    I miss our random lakat, endless chika, silly laughter,
+                    and all the little things we used to do.
+                    Until then, I'll keep them close to my heart.
+                    Miss na miss na kita. ♡
+                </p>
+
+                <figure>
+                    <img src="photo2.jpg" alt="Memory 2">
+                    <figcaption>When ordinary days became memories ♡</figcaption>
+                </figure>
+
+                <p>
+                    Distance changes where we are,
+                    not our friendship.
+                </p>
+
+            </div>
+
+            <div class="film">
+
+                <img src="photo3.jpg" alt="Memory 3">
+                <img src="photo4.jpg" alt="Memory 4">
+                <img src="photo5.jpg" alt="Memory 5">
+
+            </div>
+
+            <button class="back" onclick="show('menu')">back</button>
+
+        </section>
+
+
+        <!-- GIFT PAGE -->
+        <section id="gift" class="page">
+
+            <h1>Click the gift to open...</h1>
+
+            <button class="present"
+                onclick="openGift()"
+                aria-label="Unwrap gift">
+
+                <span>🎀</span>
+
+            </button>
+
+            <button class="back" onclick="show('menu')">back</button>
+
+        </section>
+
+
+        <!-- OPENED GIFT PAGE -->
+        <section id="opened" class="page">
+
+            <h1>Surprise, ugto!</h1>
+
+            <p class="gift-subtitle">
+                A little something for you, from home ♡
+            </p>
+
+            <div class="openbox">
+
+                <div class="gift-item">
+                    <img src="gift-photo.jpg" alt="Our special picture">
+                    <span>Our favorite memory ♡</span>
+                </div>
+
+                <div class="gift-item">
+                    <img src="teddy.png" alt="A teddy bear for Queenie">
+                    <span>A little teddy for you 🧸</span>
+                </div>
+
+                <div class="gift-item">
+                    <span class="flower">🌷</span>
+                    <span>A flower for you</span>
+                </div>
+
+            </div>
+
+            <article class="paper gift-message">
+
+                <h1>A Little Gift for You!</h1>
+
+                <p>
+                    A little virtual gift from home, until we can celebrate
+                    together again. Happy 18th birthday, Queenie!
+                    Here's to more memories, laughter and adventures.
+                </p>
+
+                <p>
+                    Distance may keep us apart, but you'll always have
+                    a home and a sister here waiting for you. ❤️
+                </p>
+
+            </article>
+
+            <button class="back" onclick="show('menu')">back</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
